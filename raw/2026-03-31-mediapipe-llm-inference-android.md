@@ -6,7 +6,7 @@
 - **Fetched:** 2026-05-02
 - **Captured by:** WebFetch (extraction; followed 301 redirect, same `developers.google.com/mediapipe/...` → `ai.google.dev/edge/mediapipe/...` pattern as parent ingest).
 
-> **Note on scope:** this is a thin snapshot. The wiki's parent ingest of the [MediaPipe LLM Inference overview page](#) (page-dated 2026-03-31) already covered the deprecation event, the LiteRT-LM successor positioning, the developer-facing LoRA confirmation, and the broader API context. This Android sub-page is mostly a deeper version of the parent with the same deprecation notice — low marginal value over what's already in the wiki. Three items captured here that the parent didn't have:
+> **Note on scope:** this is a thin snapshot. The wiki's parent ingest of the [MediaPipe LLM Inference overview page](../wiki/sources/2026-03-31-mediapipe-llm-inference.md) (page-dated 2026-03-31) already covered the deprecation event, the LiteRT-LM successor positioning, the developer-facing LoRA confirmation, and the broader API context. This Android sub-page is mostly a deeper version of the parent with the same deprecation notice — low marginal value over what's already in the wiki. Three items captured here that the parent didn't have:
 
 ---
 

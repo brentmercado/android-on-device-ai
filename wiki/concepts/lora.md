@@ -93,7 +93,7 @@ Three sourced surfaces:
 
 1. **[ML Kit GenAI APIs](../entities/genai-apis.md)** — Google-internal per-API LoRA. Developer doesn't see the adapter; just calls `Summarization.getClient()` and gets +14.9 pp quality boost over base Nano.
 
-2. **[MediaPipe LLM Inference API](../entities/mediapipe-tasks.md#llm-inference-api---full-lifecycle-march-2024-launch--march-2026-deprecation)** (deprecated for Android/iOS as of Mar 2026; Web remains GA) — Developer-facing LoRA via `setLoraPath(...)`. Constraints documented above.
+2. **[MediaPipe LLM Inference API](../entities/mediapipe-tasks.md)** (deprecated for Android/iOS as of Mar 2026; Web remains GA) — Developer-facing LoRA via `setLoraPath(...)`. Constraints documented above.
 
 3. **[LiteRT-LM](../entities/litert-lm.md)** — named successor to MediaPipe LLM Inference for Android/iOS LLM use cases. Per the [Mar 2026 deprecation page](../sources/2026-03-31-mediapipe-llm-inference.md), apps with LoRA-fine-tuned variants should migrate from MediaPipe LLM Inference to LiteRT-LM. The exact LoRA API surface in LiteRT-LM is not directly sourced (open question).
 
