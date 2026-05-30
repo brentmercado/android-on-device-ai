@@ -62,3 +62,16 @@ of overwriting them*. The Android AI knowledge base is the proving ground for th
   special tooling.
 - Dates in the content run into 2026 because sources are filed with their publication
   dates; treat the corpus as a point-in-time snapshot of a fast-moving field.
+
+## License
+
+The original work in this repository — the wiki content, the `ARCHITECTURE.md` design,
+and the `CLAUDE.md` specification — is licensed under
+[Creative Commons Attribution 4.0 International (CC BY 4.0)](./LICENSE). Use it, quote it,
+build on it; just credit **Brent Mercado** and link back. CC BY (rather than a code
+license like MIT) because this repo is prose, design, and documentation, not software.
+
+Third-party source material is **not** mine to license: the `raw/` manifests describe and
+link to documents owned by Google, arXiv authors, and others, and the wiki quotes and
+paraphrases them under fair use with attribution. Rights to those underlying works remain
+with their original owners.
