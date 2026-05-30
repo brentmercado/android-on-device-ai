@@ -47,7 +47,7 @@ wiki/sources/   per-source analysis           — claims, contradictions, what c
   ▼
 wiki/entities/  concrete things               — products, chips, models, orgs
 wiki/concepts/  techniques & abstractions      } synthesis: the durable knowledge
-wiki/topics/    cross-cutting syntheses
+wiki/topics/    cross-cutting syntheses        (schema type; none filed yet)
   ▼
 wiki/overview.md   running synthesis of the whole domain
 ```
@@ -55,7 +55,12 @@ wiki/overview.md   running synthesis of the whole domain
 Two supporting files cut across all layers:
 
 - [`wiki/index.md`](./wiki/index.md) — the catalog; every page with a one-line description.
-- [`wiki/log.md`](./wiki/log.md) — append-only history of every ingest, query, and lint pass.
+- [`wiki/log.md`](./wiki/log.md) — append-only history of ingests, lint passes, and any
+  queries worth tracking.
+
+(`wiki/topics/` is part of the schema, for synthesis pages that cut across several
+entities and concepts, but none have been filed yet — consistent with the *no stubs* rule
+below: a topic page is born only when the synthesis actually warrants one.)
 
 Why layer this way? Because **provenance and synthesis have opposite update rules.** A
 source, once read, never changes — so `raw/` is immutable. Synthesis must change every

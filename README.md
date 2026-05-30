@@ -6,7 +6,7 @@ in the cloud — and the **system I designed to build and maintain it** with an 
 
 It's two things at once, and both are meant to be read:
 
-- **The content** — a dense, cross-linked, fully-cited synthesis of ~40 sources
+- **The content** — a dense, cross-linked, fully-cited synthesis of 40-plus sources
   (Google docs and blogs, academic papers, benchmark suites, technical talks, press)
   on Gemini Nano, AICore, LiteRT, MediaPipe, ML Kit GenAI APIs, on-device LLM
   performance, quantization, LoRA, and the hardware underneath.
